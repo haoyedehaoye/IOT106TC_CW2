@@ -1,0 +1,20 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# 日志
+*.log
+
+# Windows
+Application Data/
+Thumbs.db
